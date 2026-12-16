@@ -1,0 +1,101 @@
+text,actual_category,predicted_category
+my delivery agent needs urgent delivery support,Delivery,Delivery
+my reimbursement request is taking too long to process,Refund,Refund
+my tracking number needs urgent delivery support,Delivery,Delivery
+my username is not receiving the verification code,Account,Account
+my registered email is locked unexpectedly,Account,Account
+my reimbursement request has an incorrect refund amount,Refund,Refund
+my payment history needs immediate correction,Billing,Billing
+my shipping update shows an incorrect status,Delivery,Delivery
+my refund confirmation has an incorrect refund amount,Refund,Refund
+my database connection loads very slowly,Technical,Technical
+my page loading is not working properly,Technical,Technical
+my monthly invoice has not been updated,Billing,Billing
+my refund amount is higher than expected,Billing,Billing
+my payment receipt has not been updated,Billing,Billing
+my page loading does not open correctly,Technical,Technical
+my tax amount needs a detailed explanation,Billing,Billing
+my refund transaction has not been credited to my bank,Refund,Refund
+my security settings needs to be updated,Account,Account
+my page loading is unavailable right now,Technical,Technical
+my credit card charge is higher than expected,Billing,Billing
+my refund amount contains an unexpected fee,Billing,Billing
+my returned payment has not received the refund,Refund,Refund
+my monthly invoice is missing from my account,Billing,Billing
+my scheduled delivery was marked delivered incorrectly,Delivery,Delivery
+my reimbursement request has not been credited to my bank,Refund,Refund
+my profile details cannot be verified,Account,Account
+my scheduled delivery needs a delivery confirmation,Delivery,Delivery
+my monthly bill is missing from my account,Billing,Billing
+my security settings cannot be accessed,Account,Account
+my system notification is unavailable right now,Technical,Technical
+my page loading keeps showing an error,Technical,Technical
+my browser access stops responding suddenly,Technical,Technical
+my system notification needs technical support,Technical,Technical
+my refund confirmation was approved but not paid,Refund,Refund
+my software dashboard is not working properly,Technical,Technical
+my order shipment is taking longer than expected,Delivery,Delivery
+my account password cannot be verified,Account,Account
+my courier service has a missing package,Delivery,Delivery
+my duplicate payment is higher than expected,Billing,Billing
+my reimbursement request needs a refund confirmation,Refund,Refund
+my profile details has incorrect personal details,Account,Account
+my refund request needs a refund confirmation,Refund,Refund
+my order shipment was marked delivered incorrectly,Delivery,Delivery
+my server connection is not working properly,Technical,Technical
+my shipping update is delayed unexpectedly,Delivery,Delivery
+my account access needs a password reset,Account,Account
+my mobile application fails after the latest update,Technical,Technical
+my phone number needs to be updated,Account,Account
+my refund amount needs immediate correction,Billing,Billing
+my billing statement was not processed correctly,Billing,Billing
+my account password is locked unexpectedly,Account,Account
+my refund balance requires refund processing,Refund,Refund
+my account verification is locked unexpectedly,Account,Account
+my parcel status needs urgent delivery support,Delivery,Delivery
+my user profile is locked unexpectedly,Account,Account
+my package delivery was marked delivered incorrectly,Delivery,Delivery
+my browser access is not working properly,Technical,Technical
+my website login keeps showing an error,Technical,Technical
+my account access needs identity verification,Account,Account
+my phone number needs identity verification,Account,Account
+my refund balance was approved but not paid,Refund,Refund
+my courier service needs urgent delivery support,Delivery,Delivery
+my returned payment requires refund processing,Refund,Refund
+my refund request is taking too long to process,Refund,Refund
+my account password is showing incorrect information,Account,Account
+my scheduled delivery shows an incorrect status,Delivery,Delivery
+my shipping update needs urgent delivery support,Delivery,Delivery
+my refund confirmation is still waiting for reimbursement,Refund,Refund
+my refund amount shows an incorrect amount,Billing,Refund
+my account access requires account recovery,Account,Account
+my refund balance has not received the refund,Refund,Refund
+my order shipment was delivered to the wrong address,Delivery,Delivery
+my software dashboard needs technical support,Technical,Technical
+my courier service is delayed unexpectedly,Delivery,Delivery
+my returned product is taking too long to process,Refund,Refund
+my page loading needs technical support,Technical,Technical
+my download feature shows an unexpected error message,Technical,Technical
+my cancelled order was approved but not paid,Refund,Refund
+my account password needs to be updated,Account,Account
+my application update stops responding suddenly,Technical,Technical
+my payment receipt contains an unexpected fee,Billing,Billing
+my monthly invoice contains an unexpected fee,Billing,Billing
+my payment receipt is missing from my account,Billing,Billing
+my account settings needs identity verification,Account,Account
+my account verification is showing incorrect information,Account,Account
+my delivery address is delayed unexpectedly,Delivery,Delivery
+my billing statement has a calculation error,Billing,Billing
+my system notification is not working properly,Technical,Technical
+my refund status is still waiting for reimbursement,Refund,Refund
+my refund balance needs an update on reimbursement,Refund,Refund
+my registered email requires account recovery,Account,Account
+my mobile application does not open correctly,Technical,Technical
+my database connection keeps showing an error,Technical,Technical
+my payment history has a calculation error,Billing,Billing
+my monthly invoice was not processed correctly,Billing,Billing
+my online order has not arrived yet,Delivery,Delivery
+my tax amount was not processed correctly,Billing,Billing
+my cancelled subscription is still waiting for reimbursement,Refund,Refund
+my online order has no tracking update,Delivery,Delivery
+my tracking number is delayed unexpectedly,Delivery,Delivery

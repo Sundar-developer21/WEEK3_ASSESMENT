@@ -1,0 +1,6 @@
+,Account,Billing,Delivery,Refund,Technical
+Account,20,0,0,0,0
+Billing,0,19,0,1,0
+Delivery,0,0,20,0,0
+Refund,0,0,0,20,0
+Technical,0,0,0,0,20

@@ -1,0 +1,501 @@
+text,category
+My order shipment was marked delivered incorrectly.,Delivery
+My subscription fee shows an incorrect amount.,Billing
+My tracking number is delayed unexpectedly.,Delivery
+My application update is not working properly.,Technical
+My server connection crashes during operation.,Technical
+My tracking number was delivered to the wrong address.,Delivery
+My shipping update has no tracking update.,Delivery
+My server connection fails after the latest update.,Technical
+My monthly bill contains an unexpected fee.,Billing
+My cancelled order requires refund processing.,Refund
+My payment history needs a detailed explanation.,Billing
+My server connection loads very slowly.,Technical
+My cancelled subscription was approved but not paid.,Refund
+My billing statement is higher than expected.,Billing
+My order shipment needs urgent delivery support.,Delivery
+My delivery agent is taking longer than expected.,Delivery
+My refund status has not been credited to my bank.,Refund
+My monthly invoice has not been updated.,Billing
+My parcel status was marked delivered incorrectly.,Delivery
+My reimbursement request has an incorrect refund amount.,Refund
+My cancelled order is taking too long to process.,Refund
+My returned product has not received the refund.,Refund
+My user profile is not receiving the verification code.,Account
+My parcel status is delayed unexpectedly.,Delivery
+My duplicate payment has not been updated.,Billing
+My returned product needs an update on reimbursement.,Refund
+My refund confirmation was approved but not paid.,Refund
+My account password is showing incorrect information.,Account
+My website login keeps showing an error.,Technical
+My tracking number was marked delivered incorrectly.,Delivery
+My refund status needs a refund confirmation.,Refund
+My parcel status has a missing package.,Delivery
+My cancelled order has not been credited to my bank.,Refund
+My page loading is not working properly.,Technical
+My credit card charge is higher than expected.,Billing
+My courier service is taking longer than expected.,Delivery
+My refund balance is taking too long to process.,Refund
+My monthly invoice is missing from my account.,Billing
+My account access requires account recovery.,Account
+My subscription fee needs a detailed explanation.,Billing
+My tracking number shows an incorrect status.,Delivery
+My subscription fee is higher than expected.,Billing
+My refund status shows a pending refund status.,Refund
+My application update loads very slowly.,Technical
+My subscription fee was not processed correctly.,Billing
+My refund amount contains an unexpected fee.,Billing
+My monthly invoice shows an incorrect amount.,Billing
+My payment receipt is higher than expected.,Billing
+My refund status was approved but not paid.,Refund
+My credit card charge contains an unexpected fee.,Billing
+My credit card charge needs a detailed explanation.,Billing
+My software dashboard is not working properly.,Technical
+My website login crashes during operation.,Technical
+My cancelled order is still waiting for reimbursement.,Refund
+My page loading stops responding suddenly.,Technical
+My tax amount shows an incorrect amount.,Billing
+My download feature stops responding suddenly.,Technical
+My monthly bill needs a detailed explanation.,Billing
+My account settings needs a password reset.,Account
+My monthly bill needs immediate correction.,Billing
+My returned payment shows a pending refund status.,Refund
+My registered email is not receiving the verification code.,Account
+My courier service needs a delivery confirmation.,Delivery
+My refund transaction is still waiting for reimbursement.,Refund
+My payment history was not processed correctly.,Billing
+My payment history is higher than expected.,Billing
+My returned product was approved but not paid.,Refund
+My duplicate payment shows an incorrect amount.,Billing
+My username cannot be verified.,Account
+My order shipment has not arrived yet.,Delivery
+My delivery address was marked delivered incorrectly.,Delivery
+My order shipment needs a delivery confirmation.,Delivery
+My security settings needs a password reset.,Account
+My user profile requires account recovery.,Account
+My shipping update needs urgent delivery support.,Delivery
+My tracking number has no tracking update.,Delivery
+My username needs a password reset.,Account
+My payment history needs immediate correction.,Billing
+My refund status has not received the refund.,Refund
+My refund status is still waiting for reimbursement.,Refund
+My server connection needs technical support.,Technical
+My credit card charge shows an incorrect amount.,Billing
+My refund confirmation has not been credited to my bank.,Refund
+My software dashboard needs technical support.,Technical
+My order shipment was delivered to the wrong address.,Delivery
+My monthly invoice needs a detailed explanation.,Billing
+My mobile application is unavailable right now.,Technical
+My returned payment requires refund processing.,Refund
+My delivery address was delivered to the wrong address.,Delivery
+My username has incorrect personal details.,Account
+My order shipment has a missing package.,Delivery
+My refund request is taking too long to process.,Refund
+My delivery address needs urgent delivery support.,Delivery
+My tracking number is taking longer than expected.,Delivery
+My returned product has not been credited to my bank.,Refund
+My shipping update is delayed unexpectedly.,Delivery
+My duplicate payment contains an unexpected fee.,Billing
+My tax amount is higher than expected.,Billing
+My reimbursement request is still waiting for reimbursement.,Refund
+My tax amount was not processed correctly.,Billing
+My account access cannot be accessed.,Account
+My refund transaction was approved but not paid.,Refund
+My payment history shows an incorrect amount.,Billing
+My delivery address has no tracking update.,Delivery
+My delivery address needs a delivery confirmation.,Delivery
+My duplicate payment was charged twice.,Billing
+My order shipment is delayed unexpectedly.,Delivery
+My account access cannot be verified.,Account
+My order shipment has no tracking update.,Delivery
+My software dashboard does not open correctly.,Technical
+My system notification is not working properly.,Technical
+My refund transaction requires refund processing.,Refund
+My scheduled delivery needs urgent delivery support.,Delivery
+My tax amount is missing from my account.,Billing
+My returned payment has not received the refund.,Refund
+My account password requires account recovery.,Account
+My security settings cannot be verified.,Account
+My security settings needs to be updated.,Account
+My system notification is unavailable right now.,Technical
+My credit card charge was not processed correctly.,Billing
+My user profile is showing incorrect information.,Account
+My browser access loads very slowly.,Technical
+My package delivery shows an incorrect status.,Delivery
+My page loading is unavailable right now.,Technical
+My account password needs a password reset.,Account
+My security settings requires account recovery.,Account
+My refund confirmation has an incorrect refund amount.,Refund
+My phone number cannot be accessed.,Account
+My browser access is unavailable right now.,Technical
+My online order is delayed unexpectedly.,Delivery
+My payment receipt contains an unexpected fee.,Billing
+My page loading crashes during operation.,Technical
+My cancelled order needs an update on reimbursement.,Refund
+My account password is not receiving the verification code.,Account
+My mobile application crashes during operation.,Technical
+My refund amount is higher than expected.,Billing
+My software dashboard keeps showing an error.,Technical
+My billing statement was not processed correctly.,Billing
+My refund amount has a calculation error.,Billing
+My profile details cannot be verified.,Account
+My duplicate payment is higher than expected.,Billing
+My username is not receiving the verification code.,Account
+My refund balance was approved but not paid.,Refund
+My billing statement has not been updated.,Billing
+My phone number is not receiving the verification code.,Account
+My account verification is showing incorrect information.,Account
+My subscription fee needs immediate correction.,Billing
+My registered email needs a password reset.,Account
+My account password needs identity verification.,Account
+My cancelled subscription has an incorrect refund amount.,Refund
+My tax amount needs immediate correction.,Billing
+My browser access shows an unexpected error message.,Technical
+My tax amount needs a detailed explanation.,Billing
+My duplicate payment is missing from my account.,Billing
+My refund request has an incorrect refund amount.,Refund
+My shipping update shows an incorrect status.,Delivery
+My subscription fee has not been updated.,Billing
+My username requires account recovery.,Account
+My refund status requires refund processing.,Refund
+My monthly invoice was not processed correctly.,Billing
+My mobile application keeps showing an error.,Technical
+My delivery agent has a missing package.,Delivery
+My reimbursement request has not received the refund.,Refund
+My payment history was charged twice.,Billing
+My refund confirmation has not received the refund.,Refund
+My returned product has an incorrect refund amount.,Refund
+My duplicate payment has a calculation error.,Billing
+My refund amount is missing from my account.,Billing
+My refund transaction has an incorrect refund amount.,Refund
+My download feature is unavailable right now.,Technical
+My refund amount shows an incorrect amount.,Billing
+My system notification stops responding suddenly.,Technical
+My refund balance needs an update on reimbursement.,Refund
+My download feature needs technical support.,Technical
+My server connection does not open correctly.,Technical
+My application update stops responding suddenly.,Technical
+My courier service has not arrived yet.,Delivery
+My website login needs technical support.,Technical
+My server connection is unavailable right now.,Technical
+My online order needs a delivery confirmation.,Delivery
+My package delivery has a missing package.,Delivery
+My application update crashes during operation.,Technical
+My returned payment has not been credited to my bank.,Refund
+My profile details is showing incorrect information.,Account
+My returned payment is taking too long to process.,Refund
+My website login does not open correctly.,Technical
+My scheduled delivery is delayed unexpectedly.,Delivery
+My refund amount has not been updated.,Billing
+My user profile cannot be verified.,Account
+My download feature crashes during operation.,Technical
+My refund transaction needs a refund confirmation.,Refund
+My scheduled delivery shows an incorrect status.,Delivery
+My cancelled order has not received the refund.,Refund
+My registered email requires account recovery.,Account
+My database connection needs technical support.,Technical
+My username is showing incorrect information.,Account
+My application update needs technical support.,Technical
+My credit card charge was charged twice.,Billing
+My software dashboard shows an unexpected error message.,Technical
+My shipping update was delivered to the wrong address.,Delivery
+My refund confirmation shows a pending refund status.,Refund
+My subscription fee was charged twice.,Billing
+My profile details requires account recovery.,Account
+My application update keeps showing an error.,Technical
+My page loading needs technical support.,Technical
+My database connection is unavailable right now.,Technical
+My username needs to be updated.,Account
+My billing statement was charged twice.,Billing
+My reimbursement request requires refund processing.,Refund
+My delivery agent was delivered to the wrong address.,Delivery
+My user profile has incorrect personal details.,Account
+My database connection is not working properly.,Technical
+My package delivery is delayed unexpectedly.,Delivery
+My account access is not receiving the verification code.,Account
+My profile details needs to be updated.,Account
+My tracking number has a missing package.,Delivery
+My online order needs urgent delivery support.,Delivery
+My profile details needs identity verification.,Account
+My courier service needs urgent delivery support.,Delivery
+My account settings needs identity verification.,Account
+My delivery address has not arrived yet.,Delivery
+My account settings cannot be verified.,Account
+My duplicate payment needs a detailed explanation.,Billing
+My browser access does not open correctly.,Technical
+My database connection stops responding suddenly.,Technical
+My tracking number has not arrived yet.,Delivery
+My account settings is not receiving the verification code.,Account
+My refund balance needs a refund confirmation.,Refund
+My account verification needs a password reset.,Account
+My payment history contains an unexpected fee.,Billing
+My website login stops responding suddenly.,Technical
+My payment history is missing from my account.,Billing
+My cancelled subscription is taking too long to process.,Refund
+My duplicate payment was not processed correctly.,Billing
+My package delivery is taking longer than expected.,Delivery
+My parcel status has not arrived yet.,Delivery
+My delivery agent is delayed unexpectedly.,Delivery
+My download feature loads very slowly.,Technical
+My mobile application does not open correctly.,Technical
+My system notification crashes during operation.,Technical
+My courier service shows an incorrect status.,Delivery
+My server connection stops responding suddenly.,Technical
+My refund balance shows a pending refund status.,Refund
+My monthly invoice was charged twice.,Billing
+My package delivery needs urgent delivery support.,Delivery
+My page loading loads very slowly.,Technical
+My payment receipt needs a detailed explanation.,Billing
+My monthly bill was charged twice.,Billing
+My tracking number needs a delivery confirmation.,Delivery
+My system notification loads very slowly.,Technical
+My refund balance requires refund processing.,Refund
+My account verification has incorrect personal details.,Account
+My returned payment is still waiting for reimbursement.,Refund
+My download feature shows an unexpected error message.,Technical
+My security settings is locked unexpectedly.,Account
+My cancelled subscription needs an update on reimbursement.,Refund
+My browser access is not working properly.,Technical
+My delivery address is delayed unexpectedly.,Delivery
+My system notification keeps showing an error.,Technical
+My refund confirmation is still waiting for reimbursement.,Refund
+My security settings has incorrect personal details.,Account
+My page loading does not open correctly.,Technical
+My delivery agent has no tracking update.,Delivery
+My duplicate payment needs immediate correction.,Billing
+My page loading shows an unexpected error message.,Technical
+My account access is showing incorrect information.,Account
+My refund request was approved but not paid.,Refund
+My refund amount was not processed correctly.,Billing
+My refund confirmation needs an update on reimbursement.,Refund
+My software dashboard crashes during operation.,Technical
+My page loading keeps showing an error.,Technical
+My registered email is showing incorrect information.,Account
+My account verification needs to be updated.,Account
+My scheduled delivery needs a delivery confirmation.,Delivery
+My username needs identity verification.,Account
+My order shipment is taking longer than expected.,Delivery
+My parcel status has no tracking update.,Delivery
+My scheduled delivery has no tracking update.,Delivery
+My account settings is showing incorrect information.,Account
+My application update shows an unexpected error message.,Technical
+My delivery address shows an incorrect status.,Delivery
+My phone number has incorrect personal details.,Account
+My reimbursement request is taking too long to process.,Refund
+My account access needs to be updated.,Account
+My database connection keeps showing an error.,Technical
+My cancelled order needs a refund confirmation.,Refund
+My account access needs identity verification.,Account
+My returned payment has an incorrect refund amount.,Refund
+My parcel status was delivered to the wrong address.,Delivery
+My account password needs to be updated.,Account
+My scheduled delivery has not arrived yet.,Delivery
+My account settings cannot be accessed.,Account
+My parcel status needs a delivery confirmation.,Delivery
+My package delivery has no tracking update.,Delivery
+My software dashboard loads very slowly.,Technical
+My database connection fails after the latest update.,Technical
+My shipping update was marked delivered incorrectly.,Delivery
+My refund request requires refund processing.,Refund
+My refund confirmation requires refund processing.,Refund
+My returned product is taking too long to process.,Refund
+My refund request has not been credited to my bank.,Refund
+My phone number is locked unexpectedly.,Account
+My order shipment shows an incorrect status.,Delivery
+My server connection is not working properly.,Technical
+My browser access needs technical support.,Technical
+My system notification fails after the latest update.,Technical
+My username cannot be accessed.,Account
+My registered email has incorrect personal details.,Account
+My application update fails after the latest update.,Technical
+My mobile application stops responding suddenly.,Technical
+My online order was delivered to the wrong address.,Delivery
+My account settings is locked unexpectedly.,Account
+My refund request needs a refund confirmation.,Refund
+My shipping update is taking longer than expected.,Delivery
+My system notification needs technical support.,Technical
+My profile details cannot be accessed.,Account
+My returned product needs a refund confirmation.,Refund
+My system notification shows an unexpected error message.,Technical
+My package delivery was marked delivered incorrectly.,Delivery
+My scheduled delivery was marked delivered incorrectly.,Delivery
+My page loading fails after the latest update.,Technical
+My refund request needs an update on reimbursement.,Refund
+My billing statement has a calculation error.,Billing
+My cancelled order was approved but not paid.,Refund
+My tax amount was charged twice.,Billing
+My phone number cannot be verified.,Account
+My tax amount has not been updated.,Billing
+My registered email is locked unexpectedly.,Account
+My browser access crashes during operation.,Technical
+My courier service is delayed unexpectedly.,Delivery
+My database connection crashes during operation.,Technical
+My credit card charge has not been updated.,Billing
+My tax amount has a calculation error.,Billing
+My monthly bill shows an incorrect amount.,Billing
+My mobile application shows an unexpected error message.,Technical
+My software dashboard fails after the latest update.,Technical
+My delivery agent was marked delivered incorrectly.,Delivery
+My delivery address is taking longer than expected.,Delivery
+My account password cannot be accessed.,Account
+My tax amount contains an unexpected fee.,Billing
+My payment receipt was not processed correctly.,Billing
+My user profile needs a password reset.,Account
+My returned payment needs a refund confirmation.,Refund
+My delivery agent needs a delivery confirmation.,Delivery
+My download feature does not open correctly.,Technical
+My payment receipt needs immediate correction.,Billing
+My reimbursement request needs an update on reimbursement.,Refund
+My returned product shows a pending refund status.,Refund
+My account verification is locked unexpectedly.,Account
+My registered email needs to be updated.,Account
+My account settings requires account recovery.,Account
+My refund request shows a pending refund status.,Refund
+My billing statement contains an unexpected fee.,Billing
+My account verification cannot be verified.,Account
+My reimbursement request needs a refund confirmation.,Refund
+My mobile application is not working properly.,Technical
+My account verification is not receiving the verification code.,Account
+My refund balance is still waiting for reimbursement.,Refund
+My phone number needs a password reset.,Account
+My website login is unavailable right now.,Technical
+My monthly bill is missing from my account.,Billing
+My registered email cannot be verified.,Account
+My profile details is locked unexpectedly.,Account
+My payment receipt is missing from my account.,Billing
+My refund amount was charged twice.,Billing
+My credit card charge needs immediate correction.,Billing
+My security settings cannot be accessed.,Account
+My shipping update has a missing package.,Delivery
+My user profile needs to be updated.,Account
+My cancelled subscription has not received the refund.,Refund
+My refund amount needs a detailed explanation.,Billing
+My returned payment was approved but not paid.,Refund
+My user profile cannot be accessed.,Account
+My user profile is locked unexpectedly.,Account
+My username is locked unexpectedly.,Account
+My software dashboard is unavailable right now.,Technical
+My refund status needs an update on reimbursement.,Refund
+My download feature keeps showing an error.,Technical
+My credit card charge has a calculation error.,Billing
+My application update is unavailable right now.,Technical
+My download feature is not working properly.,Technical
+My cancelled subscription shows a pending refund status.,Refund
+My monthly bill has a calculation error.,Billing
+My parcel status needs urgent delivery support.,Delivery
+My refund transaction is taking too long to process.,Refund
+My billing statement shows an incorrect amount.,Billing
+My package delivery has not arrived yet.,Delivery
+My billing statement needs immediate correction.,Billing
+My browser access keeps showing an error.,Technical
+My monthly invoice contains an unexpected fee.,Billing
+My online order is taking longer than expected.,Delivery
+My reimbursement request has not been credited to my bank.,Refund
+My refund transaction shows a pending refund status.,Refund
+My account verification needs identity verification.,Account
+My account access is locked unexpectedly.,Account
+My returned payment needs an update on reimbursement.,Refund
+My cancelled order shows a pending refund status.,Refund
+My shipping update has not arrived yet.,Delivery
+My account verification requires account recovery.,Account
+My security settings needs identity verification.,Account
+My registered email cannot be accessed.,Account
+My profile details needs a password reset.,Account
+My refund confirmation needs a refund confirmation.,Refund
+My account password is locked unexpectedly.,Account
+My reimbursement request was approved but not paid.,Refund
+My cancelled subscription has not been credited to my bank.,Refund
+My courier service was delivered to the wrong address.,Delivery
+My package delivery needs a delivery confirmation.,Delivery
+My account access has incorrect personal details.,Account
+My account password cannot be verified.,Account
+My website login shows an unexpected error message.,Technical
+My subscription fee is missing from my account.,Billing
+My security settings is not receiving the verification code.,Account
+My returned product is still waiting for reimbursement.,Refund
+My mobile application needs technical support.,Technical
+My online order has a missing package.,Delivery
+My account access needs a password reset.,Account
+My application update does not open correctly.,Technical
+My subscription fee has a calculation error.,Billing
+My online order was marked delivered incorrectly.,Delivery
+My payment receipt was charged twice.,Billing
+My returned product requires refund processing.,Refund
+My refund request has not received the refund.,Refund
+My payment history has not been updated.,Billing
+My refund balance has not received the refund.,Refund
+My monthly invoice has a calculation error.,Billing
+My profile details has incorrect personal details.,Account
+My billing statement is missing from my account.,Billing
+My phone number requires account recovery.,Account
+My refund confirmation is taking too long to process.,Refund
+My parcel status shows an incorrect status.,Delivery
+My payment receipt shows an incorrect amount.,Billing
+My online order shows an incorrect status.,Delivery
+My refund transaction has not received the refund.,Refund
+My credit card charge is missing from my account.,Billing
+My scheduled delivery has a missing package.,Delivery
+My account settings needs to be updated.,Account
+My account password has incorrect personal details.,Account
+My subscription fee contains an unexpected fee.,Billing
+My scheduled delivery is taking longer than expected.,Delivery
+My monthly bill was not processed correctly.,Billing
+My shipping update needs a delivery confirmation.,Delivery
+My phone number needs to be updated.,Account
+My browser access stops responding suddenly.,Technical
+My delivery agent has not arrived yet.,Delivery
+My refund request is still waiting for reimbursement.,Refund
+My server connection shows an unexpected error message.,Technical
+My parcel status is taking longer than expected.,Delivery
+My cancelled order has an incorrect refund amount.,Refund
+My online order has not arrived yet.,Delivery
+My phone number needs identity verification.,Account
+My billing statement needs a detailed explanation.,Billing
+My courier service has a missing package.,Delivery
+My monthly invoice needs immediate correction.,Billing
+My cancelled subscription is still waiting for reimbursement.,Refund
+My server connection keeps showing an error.,Technical
+My refund status is taking too long to process.,Refund
+My database connection shows an unexpected error message.,Technical
+My cancelled subscription requires refund processing.,Refund
+My system notification does not open correctly.,Technical
+My database connection does not open correctly.,Technical
+My monthly bill has not been updated.,Billing
+My monthly bill is higher than expected.,Billing
+My tracking number needs urgent delivery support.,Delivery
+My profile details is not receiving the verification code.,Account
+My registered email needs identity verification.,Account
+My payment receipt has not been updated.,Billing
+My courier service has no tracking update.,Delivery
+My refund balance has not been credited to my bank.,Refund
+My mobile application fails after the latest update.,Technical
+My account verification cannot be accessed.,Account
+My refund transaction needs an update on reimbursement.,Refund
+My website login is not working properly.,Technical
+My scheduled delivery was delivered to the wrong address.,Delivery
+My phone number is showing incorrect information.,Account
+My refund transaction has not been credited to my bank.,Refund
+My courier service was marked delivered incorrectly.,Delivery
+My security settings is showing incorrect information.,Account
+My delivery agent needs urgent delivery support.,Delivery
+My database connection loads very slowly.,Technical
+My mobile application loads very slowly.,Technical
+My website login fails after the latest update.,Technical
+My online order has no tracking update.,Delivery
+My payment history has a calculation error.,Billing
+My delivery address has a missing package.,Delivery
+My refund amount needs immediate correction.,Billing
+My reimbursement request shows a pending refund status.,Refund
+My package delivery was delivered to the wrong address.,Delivery
+My account settings has incorrect personal details.,Account
+My cancelled subscription needs a refund confirmation.,Refund
+My website login loads very slowly.,Technical
+My refund balance has an incorrect refund amount.,Refund
+My monthly invoice is higher than expected.,Billing
+My download feature fails after the latest update.,Technical
+My payment receipt has a calculation error.,Billing
+My browser access fails after the latest update.,Technical
+My user profile needs identity verification.,Account
+My delivery agent shows an incorrect status.,Delivery
+My refund status has an incorrect refund amount.,Refund
+My software dashboard stops responding suddenly.,Technical

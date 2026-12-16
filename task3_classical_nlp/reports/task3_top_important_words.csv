@@ -1,0 +1,51 @@
+category,rank,word,importance
+Account,1,account,1.9483000990166859
+Account,2,verification,1.460055288814491
+Account,3,profile,1.3022758259603184
+Account,4,username,1.273797217350873
+Account,5,settings,1.2265968946671546
+Account,6,accessed,1.2148251557680492
+Account,7,details,1.1918979325431693
+Account,8,verified,1.1390206830868577
+Account,9,password,1.0472892922059078
+Account,10,needs updated,0.8832542231217737
+Billing,1,monthly,1.5634284838641224
+Billing,2,payment,1.4528655444409857
+Billing,3,fee,1.3449012767663506
+Billing,4,tax,1.2214835371973944
+Billing,5,missing account,1.0064449941913773
+Billing,6,updated,0.9575969064314547
+Billing,7,calculation error,0.9443452459819441
+Billing,8,calculation,0.9443452459819441
+Billing,9,subscription fee,0.9386634349693073
+Billing,10,charged,0.9251386613322794
+Delivery,1,delivery,2.5255862265663303
+Delivery,2,tracking,1.4300604070481306
+Delivery,3,package,1.287203343432199
+Delivery,4,arrived,1.172481626761708
+Delivery,5,address,1.116248129547453
+Delivery,6,delivered,1.0575397538971751
+Delivery,7,status,1.0293613053738628
+Delivery,8,order,1.0180616385843837
+Delivery,9,parcel,0.9055237318811942
+Delivery,10,parcel status,0.9055237318811942
+Refund,1,refund,3.231370009687963
+Refund,2,reimbursement,1.6518205411637856
+Refund,3,cancelled,1.4803233183090876
+Refund,4,returned,1.436565648331212
+Refund,5,refund status,1.0785638715009105
+Refund,6,request,0.9852028697927704
+Refund,7,refund confirmation,0.940537997298491
+Refund,8,returned payment,0.8715583771711053
+Refund,9,cancelled order,0.8651544358172727
+Refund,10,cancelled subscription,0.8498018020067297
+Technical,1,application,1.2860435180022727
+Technical,2,connection,1.1982600451616907
+Technical,3,operation,0.9144173914039468
+Technical,4,crashes operation,0.9144173914039468
+Technical,5,crashes,0.9144173914039468
+Technical,6,slowly,0.8773275197217695
+Technical,7,loads,0.8773275197217695
+Technical,8,loads slowly,0.8773275197217695
+Technical,9,notification,0.865241385379091
+Technical,10,error,0.8174099413230081

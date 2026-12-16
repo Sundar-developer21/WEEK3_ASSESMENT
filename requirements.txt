@@ -1,0 +1,16 @@
+numpy
+pandas
+matplotlib
+scikit-learn
+torch
+torchvision
+torchaudio
+transformers
+datasets
+accelerate
+gensim
+fastapi
+uvicorn
+httpx
+seaborn
+joblib

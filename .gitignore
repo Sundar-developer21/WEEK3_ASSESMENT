@@ -1,0 +1,43 @@
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Environment secrets
+.env
+.env.*
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Large DistilBERT model weights
+models/task4_distilbert/model.safetensors
+models/task4_distilbert/pytorch_model.bin
+# Training checkpoints and optimizer states
+models/task4_training/
+**/checkpoint-*/
+*.safetensors
+
+# Local audit archive
+WEEK3_CODE_AUDIT.zip
+
+# Local audit archive
+WEEK3_CODE_AUDIT.zip

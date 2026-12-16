@@ -1,0 +1,10 @@
+{
+    "model": "distilbert/distilbert-base-uncased",
+    "epochs": 2,
+    "training_samples": 400,
+    "validation_samples": 100,
+    "accuracy": 0.95,
+    "macro_f1": 0.9497171590194846,
+    "training_time_seconds": 99.84843325614929,
+    "device": "CPU"
+}

@@ -1,0 +1,2 @@
+model,accuracy,macro_f1,training_time_seconds,inference_time_ms_per_sample
+TF-IDF + Logistic Regression,0.99,0.9899937460913071,0.1403038501739502,0.08336305618286133
